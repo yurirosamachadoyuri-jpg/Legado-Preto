@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Legado Preto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+<!-- Links do Jquery Mobile - CDN -->
+<link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+
+<script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+<script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+<link rel="stylesheet" href="css.css">
+
+<style>
+    /* css customizado para alterar o tema b de framework*/
+
+    .ui-page-theme-b,
+    .ui-bar-b,
+    .ui-body-b{
+        background-color: #000000 !important;
+        color: #fff !important;
+    }
+
+    /* mudança do tema b nos botões */
+    .ui-btn-b{
+        background-color: #64b0fc !important;
+        color: #fff !important;  
+        border-color: #003366 !important;
+    }
+
+    /* mudança no tema b quando o bptão tiver precionado */
+    .ui-btn-b-active,
+    .ui-btn-b-hove{
+        background-color: #68d2b9 !important;
+    }
+</style>
+</head>
+<body>
+
+    <div data-role="page" data-theme="b">
+        <header aria-label="Cabeçalho principal">
+            <div class="container nav">
+                <a class="brand" href="index.html" aria-label="Ir para o início">
+                    <span class="dot" aria-hidden="true"></span> LEGADO PRETO
+                </a>
+                <nav class="menu" aria-label="Navegação">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="vagas.html">Vagas</a></li>
+                        <li><a href="recursos.html">Recursos</a></li>
+                        <li><a href="depoimentos.html">Depoimentos</a></li>
+                        <li><a href="mentorias.html">Mentorias</a></li>
+                        <li><a href="aliado.html">Apoiar</a></li>
+                        <li><a href="entrar.html">Entrar</a></li>
+                    </ul>
+                </nav>
+                <div class="hamburger" aria-label="Abrir menu" role="button" tabindex="0" aria-expanded="false" aria-controls="menu">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </header>
+        
+        <main id="top">
+        <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container wrap">
+            
+        <div>
+        <h1>Por que o Legado Preto existe?</h1>
+        <p>"Se você estivesse contratando hoje, e recebesse dois currículos exatamente iguais, mas um deles fosse de um jovem negro da periferia — e você não soubesse disso... sua decisão seria a mesma?"<br>Essa pergunta não é um julgamento. É um <strong>convite à reflexão e à mudança.</strong></p>
+        <p>O <strong>Brasil</strong> é um país onde mais da metade da população se declara negra, mas apenas <strong>6% dos cargos de liderança</strong> são ocupados por pessoas negras. O <strong>Legado Preto</strong> nasce para <strong>quebrar barreiras</strong>, combater o viés inconsciente e criar pontes reais de oportunidade.</p>
+        <p>Todos os dias, jovens negros e negras enfrentam um sistema que muitas vezes os julga antes de ouvir sua voz. Acreditamos que <strong>talento não tem cor, mas o racismo estrutural ainda tem filtros.</strong></p>
+        <p>Nosso propósito: <strong>ampliar o protagonismo negro nas empresas,</strong> conectando juventudes negras a oportunidades reais, com desenvolvimento pessoal, profissional e emocional.</p>
+        <div class="actions"><a class="btn btn--primary" href="index.html">Voltar ao início</a></div>
+        </div>
+
+        </div>
+        </section>
+        </main>
+        <footer role="contentinfo">
+        <div class="container foot">
+            <small>&copy; 2025 Legado Preto. Todos os direitos reservados.</small>
+            <div class="links">
+                <a href="mailto:contato@legadopreto.org">contato@legadopreto.org</a>
+            </div>
+        </div>
+        </footer>
+        <script src="menu.js" defer></script>
+    </div>
+    </body>
+    </html>

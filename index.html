@@ -1,0 +1,177 @@
+<?php
+include_once("templates/header.php");
+include_once("config/url.php");
+?>
+
+<?php if (isset($printMsg) && $printMsg != ''): ?>
+
+  <p id="msg"><?= $printMsg ?></p>
+
+<?php endif; ?>
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legado Preto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Links do Jquery Mobile - CDN -->
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+
+  <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+  <link rel="stylesheet" href="css.css">
+
+  <style>
+    /* css customizado para alterar o tema b de framework*/
+
+    .ui-page-theme-b,
+    .ui-bar-b,
+    .ui-body-b {
+      background-color: #000000 !important;
+      color: #fff !important;
+    }
+
+    /* mudança do tema b nos botões */
+    .ui-btn-b {
+      background-color: #64b0fc !important;
+      color: #fff !important;
+      border-color: #003366 !important;
+    }
+
+    /* mudança no tema b quando o bptão tiver precionado */
+    .ui-btn-b-active,
+    .ui-btn-b-hove {
+      background-color: #68d2b9 !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div data-role="page" data-theme="b">
+    <header aria-label="Cabeçalho principal" data-theme="b">
+      <div class="container nav">
+        <a class="brand" href="index.html" aria-label="Ir para o início">
+          <span class="dot" aria-hidden="true"></span> LEGADO PRETO
+        </a>
+        <nav class="menu" aria-label="Navegação" data-theme="b">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="sobre.html">Sobre</a></li>
+              <li><a href="vagas.html">Vagas</a></li>
+              <li><a href="recursos.html">Recursos</a></li>
+              <li><a href="depoimentos.html">Depoimentos</a></li>
+              <li><a href="mentorias.html">Mentorias</a></li>
+              <li><a href="aliado.html">Apoiar</a></li>
+              <li><a href="entrar.html">Entrar</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger" aria-label="Abrir menu" role="button" tabindex="0" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" data-theme="b">
+      <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container wrap">
+
+          <div>
+            <div class="badge"><span></span> Diversidade é inovação. Equidade é estratégia.</div>
+            <h1>Destravando futuros negros com dignidade, <strong>representatividade</strong> e oportunidades reais.</h1>
+            <p class="lead">Em um país onde 56% da população é negra e menos de 6% está na liderança, o <strong>Legado Preto</strong> é a ponte entre talentos e empresas com compromisso real de inclusão.</p>
+            <div class="actions">
+              <a class="btn btn--primary" href="cadastro.php">Quero fazer parte</a>
+            </div><br><br>
+
+            <aside class="hero-card" aria-label="Destaques rápidos">
+              <div class="stat"><span class="chip">+56% população negra</span><span class="dim">Mercado reprimido por exclusão histórica</span></div>
+              <div class="stat"><span class="chip">+1.000.000 meta</span><span class="dim">Jovens impactados em 5 anos</span></div>
+              <div class="stat"><span class="chip">Empresas aliadas</span><span class="dim">Parcerias com metas de inclusão</span></div>
+              <hr style="border:0;border-top:1px solid #252525;margin:12px 0">
+              <div class="tick"><i></i> Trilhas formativas gratuitas e personalizadas</div>
+              <div class="tick"><i></i> Geolocalização de oportunidades</div>
+              <div class="tick"><i></i> Mentorias com profissionais negros</div>
+            </aside>
+
+            <section aria-labelledby="stats">
+              <h2 id="stats">Informações Importantes</h2>
+              <p class="lead"><em>“Se dois currículos forem idênticos, sua decisão seria a mesma sem saber que um pertence a um jovem negro da periferia?”</em></p>
+              <div class="grid cols-3" style="margin-top:18px">
+                <div class="card">
+                  <h3><strong>56%</strong> da população</h3>
+                  <p class="dim">se autodeclara preta ou parda (IBGE). Representatividade exige ação.</p>
+                </div>
+                <div class="card">
+                  <h3><strong>&lt; 6%</strong> em liderança</h3>
+                  <p class="dim">pessoas negras em altos cargos.</p>
+                </div>
+                <div class="card">
+                  <h3><strong>2x</strong> desemprego jovem</h3>
+                  <p class="dim">taxa entre jovens negros vs. brancos.</p>
+                </div>
+              </div>
+            </section>
+            <section id="eventos" aria-labelledby="events">
+              <h2 id="events">Próximos eventos & feiras</h2>
+              <p class="lead">Conexão direta com recrutadores e trilhas ao vivo.</p>
+              <div class="grid cols-3" style="margin-top:18px">
+                <div class="card">
+                  <h3>Feira Online de Talentos</h3>
+                  <p class="dim">18/09 – 19h</p>
+                </div>
+                <div class="card">
+                  <h3>Workshop: Vieses Inconscientes</h3>
+                  <p class="dim">24/09 – 18h</p>
+                </div>
+                <div class="card">
+                  <h3>Trilha Ao Vivo: Dados</h3>
+                  <p class="dim">03/10 – 20h</p>
+                </div>
+              </div>
+            </section>
+            <section aria-labelledby="cta">
+              <div class="cta-block">
+                <h2 id="cta">Pronto(a) para destravar futuros?</h2>
+                <p>Não queremos favores. Queremos parceiros e decisões que mudam destinos. O futuro é preto — e começa agora.</p>
+                <div class="actions" style="justify-content:center">
+                  <a class="btn btn--ghost" href="aliado.php">Quero apoiar</a>
+                </div>
+              </div>
+            </section>
+          </div>
+
+        </div>
+      </section>
+    </main>
+    <footer role="contentinfo">
+      <div class="container foot">
+        <small>&copy; 2025 Legado Preto. Todos os direitos reservados.</small>
+        <div class="links">
+          <a href="mailto:contato@legadopreto.org">contato@legadopreto.org</a>
+        </div>
+      </div>
+    </footer>
+    <script src="menu.js" defer></script>
+
+    <script>
+      $(document).ready(function() {
+        $("#toggle-theme").click(function() {
+          $("body").toggleClass("dark-theme");
+        });
+      });
+    </script>
+  </div>
+</body>
+
+</html>

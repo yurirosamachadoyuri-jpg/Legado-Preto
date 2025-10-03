@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Legado Preto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Links do Jquery Mobile - CDN -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <link rel="stylesheet" href="css.css">
+    
+    <style>
+        /* css customizado para alterar o tema b de framework*/
+
+        .ui-page-theme-b,
+        .ui-bar-b,
+        .ui-body-b {
+            background-color: #000000 !important;
+            color: #fff !important;
+        }
+
+        /* mudança do tema b nos botões */
+        .ui-btn-b {
+            background-color: #64b0fc !important;
+            color: #fff !important;
+            border-color: #003366 !important;
+        }
+
+        /* mudança no tema b quando o bptão tiver precionado */
+        .ui-btn-b-active,
+        .ui-btn-b-hove {
+            background-color: #68d2b9 !important;
+        }
+    </style>
+</head>
+
+<body>
+    <div data-role="page" data-theme="b">
+        <header aria-label="Cabeçalho principal" data-theme="b">
+            <div class="container nav">
+                <a class="brand" href="index.html" aria-label="Ir para o início">
+                    <span class="dot" aria-hidden="true"></span> LEGADO PRETO
+                </a>
+                <nav class="menu" aria-label="Navegação" data-theme="b">
+                        <ul> 
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="sobre.html">Sobre</a></li>
+                            <li><a href="vagas.html">Vagas</a></li>
+                            <li><a href="recursos.html">Recursos</a></li>
+                            <li><a href="depoimentos.html">Depoimentos</a></li>
+                            <li><a href="mentorias.html">Mentorias</a></li>
+                            <li><a href="aliado.html">Apoiar</a></li>
+                            <li><a href="entrar.html">Entrar</a></li>
+                        </ul>
+                </nav>
+                <div class="hamburger" aria-label="Abrir menu" role="button" tabindex="0" aria-expanded="false" aria-controls="menu">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+
+            <section id="cadastro">
+                <h2>Cadastro de Usuários</h2>
+                <p>Preencha o formulário e compartilhe sua trajetória além do currículo.</p>
+                <form action="index.html" method="get"><br><br><br>
+                    <input type="text" placeholder="Nome completo" required><br><br>
+                    <input type="email" placeholder="E-mail" required><br><br>
+                    <input type="text" placeholder="Bairro / Cidade" required><br><br>
+                    <textarea placeholder="Conte sua trajetória (estudos, projetos, sonhos...)"></textarea><br><br>
+                    <button type="submit">Enviar</button>
+                    <a href="index.html">
+                        <button type="button">Voltar</button>
+                    </a>
+                </form>
+            </section><br><br><br><br><br><br>
+
+            <footer>
+                &copy; 2025 Raízes da Liberdade — Todos os direitos reservados.
+            </footer>
+            </<div>
+
+</body>
+
+</html>
